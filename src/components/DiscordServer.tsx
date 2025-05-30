@@ -111,7 +111,7 @@ export default function DiscordServer() {
           {/* Join Button */}
           <div className="shrink-0">
             <a 
-              href="https://discord.gg/seKddFKHUQ" 
+              href="https://discord.gg/Z2u6UEApnE" 
               target="_blank" 
               rel="noopener noreferrer"
               className="px-4 py-2 bg-[#5865F2] hover:bg-[#4752C4] text-white text-sm rounded-md transition-colors whitespace-nowrap"
