@@ -8,6 +8,7 @@ interface DiscordServerData {
   description: string | null;
   banner: string | null;
   features: string[];
+  inviteCode: string;
   members: {
     username: string;
     status: string;
@@ -111,7 +112,7 @@ export default function DiscordServer() {
           {/* Join Button */}
           <div className="shrink-0">
             <a 
-              href={`https://discord.gg/${DISCORD_INVITE_CODE}`}
+              href={`https://discord.gg/${serverData.inviteCode}`}
               target="_blank" 
               rel="noopener noreferrer"
               className="px-4 py-2 bg-[#5865F2] hover:bg-[#4752C4] text-white text-sm rounded-md transition-colors whitespace-nowrap"
@@ -123,4 +124,4 @@ export default function DiscordServer() {
       </div>
     </div>
   );
-} 
+}
