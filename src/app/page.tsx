@@ -24,14 +24,14 @@ const CONFIG = {
 
 const personInfo = {
   name: "Natan",
-  username: "vampnms",
+  username: "18scr",
   discordId: "325277759855132682",
   socialLinks: {
     mail: "mailto:natannalfarizqi@gmail.com",
     spotify: "https://open.spotify.com/user/31tmsanmnz6epirtoadfgtjd7etm?si=_rjw-StqQ0evszjTfJDaPw&nd=1&dlsi=b966f2e9f36248d0",
     discord: "https://discord.com/users/325277759855132682",
     youtube: "https://youtube.com/@4natann",
-    instagram: "https://www.instagram.com/vampnms"
+    instagram: "https://www.instagram.com/18scr_"
   }
 };
 
