@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 const DISCORD_GUILD_ID = '1395297958567874641';
-const DISCORD_INVITE_CODE = 'GvKGJKhh';
+const DISCORD_INVITE_CODE = 'uuMTfZChp4';
 const DISCORD_WIDGET_URL = `https://discord.com/api/guilds/${DISCORD_GUILD_ID}/widget.json`;
 const DISCORD_INVITE_API = `https://discord.com/api/v10/invites/${DISCORD_INVITE_CODE}?with_counts=true`;
 const DISCORD_CDN = 'https://cdn.discordapp.com';
