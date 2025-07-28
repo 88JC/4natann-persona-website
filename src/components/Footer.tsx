@@ -5,7 +5,7 @@ const Footer: React.FC = () => {
     <footer className="mt-auto py-4">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <p className="hidden md:block text-sm text-gray-600 dark:text-gray-400">
+          <p className="text-sm text-gray-600 dark:text-gray-400">
             Powered by{' '}
             <a 
               href="https://jecky.id" 

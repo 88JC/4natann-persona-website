@@ -32,6 +32,7 @@ export async function GET() {
     return NextResponse.json({
       success: true,
       data: {
+        inviteCode: DISCORD_INVITE_CODE,
         memberCount: widgetData.presence_count,
         totalMembers: inviteData.approximate_member_count || 0,
         members: widgetData.members.map((member: any) => ({
